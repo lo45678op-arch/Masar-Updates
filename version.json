@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "3.9.1",
-  "downloadUrl": "https://github.com/lo45678op-arch/Masar-Updates/releases/latest/download/Masar-Release.apk",
-  "changelog": "• راه‌اندازی پوش نوتیفیکیشن آنی اطلاعیه‌های هیئت\n• بهبود صدای اذان با تقویت بلندگو، کنترل ولوم و اولویت هندزفری\n• افزودن سوییچ بیدارباش قوی اذان صبح (کانال آلارم)\n• راه‌اندازی آپدیت خودکار واقعی با دانلود مستقیم داخل برنامه",
+  "versionCode": 21,
+  "versionName": "3.9.2",
+  "downloadUrl": "https://github.com/lo45678op-arch/Masar-Updates/releases/download/3.9.2/app-release.apk",
+  "changelog": "• افزودن سرویس پیش‌زمینه رسمی (Foreground Service) برای پخش تضمینی اذان صبح در حالت خواب عمیق گوشی\n• زمان‌بندی خودکار مجدد آلارم‌های اذان پس از آپدیت اپلیکیشن و تغییر ساعت\n• اصلاح استاندارد AlarmClockInfo برای اجرای دقیق آلارم در اندروید ۱۴ و ۱۵",
   "forceUpdate": false
 }
